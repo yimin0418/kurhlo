@@ -17,9 +17,9 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-mobile-dark.svg?v=9">
-    <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg?v=9">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=9">
-    <img src="assets/activity.svg?v=9" alt="Cumulative public contributions over the past year." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-mobile-dark.svg?v=10">
+    <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg?v=10">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=10">
+    <img src="assets/activity.svg?v=10" alt="Cumulative public contributions over the past year. A comet traces the monthly staircase." width="100%">
   </picture>
 </p>

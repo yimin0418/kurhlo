@@ -6,6 +6,11 @@
     .serif { font-family: "Iowan Old Style", Georgia, "Palatino Linotype", "Times New Roman", serif; font-variant-numeric: tabular-nums; }
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
     .line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .animated { display: none; }
+      .still { display: inline; }
+    }
   </style>
   <defs>
     <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
@@ -19,12 +24,33 @@
   </defs>
   <line x1="16" x2="344" y1="8" y2="8" stroke="#212834"/>
   <text x="16" y="28" class="mono" fill="#64748b" font-size="10" font-weight="600" letter-spacing="1.2">PUBLIC CONTRIBUTIONS</text>
+  <text x="16" y="52" class="serif" fill="#edf2f7" font-size="23" font-weight="700">319<tspan dx="8" class="mono" font-size="10.5" font-weight="400" fill="#64748b">past year</tspan></text>
   <line x1="16" x2="344" y1="82.0" y2="82.0" stroke="#212834" stroke-dasharray="2 4" opacity=".7"/>
   <line x1="16" x2="344" y1="102" y2="102" stroke="#212834"/>
-  <path d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000 V102 H16 Z" fill="url(#act-area)"/>
-  <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" stroke="url(#mint)" stroke-width="1.75"/>
-  <circle cx="344" cy="62" r="5.7" fill="#7dd3fc" opacity=".22"/><circle cx="344" cy="62" r="2.9" fill="#7dd3fc"/>
-  <text x="16" y="52" class="serif" fill="#edf2f7" font-size="23" font-weight="700">319<tspan dx="8" class="mono" font-size="10.5" font-weight="400" fill="#64748b">past year</tspan></text>
+  <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" stroke="#6ee7b7" stroke-width="1.2" opacity=".28"/>
+  <g class="animated" aria-hidden="true">
+    <g opacity="1"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.000000;0.433333;0.458333;1.000000" dur="12s" repeatCount="indefinite"/><path d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000 V102 H16 Z" fill="url(#act-area)"/></g>
+    <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" pathLength="1" stroke="url(#mint)" stroke-width="1.75" stroke-dasharray="1"><animate attributeName="stroke-dashoffset" values="1.000000;0.941233;0.865325;0.796763;0.720514;0.646033;0.561948;0.440785;0.360448;0.274999;0.193022;0.114047;0.029344;0.000000;0.000000" keyTimes="0.000000;0.033333;0.066667;0.100000;0.133333;0.166667;0.200000;0.233333;0.266667;0.300000;0.333333;0.366667;0.400000;0.433333;1.000000" dur="12s" repeatCount="indefinite"/></path>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0.000000;0.014000;0.433333;0.458333;1.000000" dur="12s" repeatCount="indefinite"/>
+      <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" pathLength="1" stroke="#7dd3fc" stroke-width="1.7" stroke-opacity="0.2" stroke-dasharray="0.014946 1"><animate attributeName="stroke-dashoffset" values="0.059783;0.001015;-0.074892;-0.143454;-0.219703;-0.294184;-0.378270;-0.499432;-0.579770;-0.665218;-0.747196;-0.826170;-0.910874;-0.940217;-0.940217" keyTimes="0.000000;0.033333;0.066667;0.100000;0.133333;0.166667;0.200000;0.233333;0.266667;0.300000;0.333333;0.366667;0.400000;0.433333;1.000000" dur="12s" repeatCount="indefinite"/></path>
+      <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" pathLength="1" stroke="#7dd3fc" stroke-width="2.1" stroke-opacity="0.36" stroke-dasharray="0.014946 1"><animate attributeName="stroke-dashoffset" values="0.044837;-0.013930;-0.089838;-0.158400;-0.234649;-0.309130;-0.393215;-0.514378;-0.594715;-0.680164;-0.762141;-0.841116;-0.925819;-0.955163;-0.955163" keyTimes="0.000000;0.033333;0.066667;0.100000;0.133333;0.166667;0.200000;0.233333;0.266667;0.300000;0.333333;0.366667;0.400000;0.433333;1.000000" dur="12s" repeatCount="indefinite"/></path>
+      <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" pathLength="1" stroke="#7dd3fc" stroke-width="2.6" stroke-opacity="0.56" stroke-dasharray="0.014946 1"><animate attributeName="stroke-dashoffset" values="0.029891;-0.028876;-0.104784;-0.173346;-0.249594;-0.324076;-0.408161;-0.529324;-0.609661;-0.695110;-0.777087;-0.856062;-0.940765;-0.970109;-0.970109" keyTimes="0.000000;0.033333;0.066667;0.100000;0.133333;0.166667;0.200000;0.233333;0.266667;0.300000;0.333333;0.366667;0.400000;0.433333;1.000000" dur="12s" repeatCount="indefinite"/></path>
+      <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" pathLength="1" stroke="#7dd3fc" stroke-width="3.2" stroke-opacity="0.8" stroke-dasharray="0.014946 1"><animate attributeName="stroke-dashoffset" values="0.014946;-0.043822;-0.119729;-0.188291;-0.264540;-0.339021;-0.423107;-0.544269;-0.624607;-0.710055;-0.792033;-0.871007;-0.955711;-0.985054;-0.985054" keyTimes="0.000000;0.033333;0.066667;0.100000;0.133333;0.166667;0.200000;0.233333;0.266667;0.300000;0.333333;0.366667;0.400000;0.433333;1.000000" dur="12s" repeatCount="indefinite"/></path>
+      <g>
+        <animateMotion path="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" keyPoints="0.000000;0.058767;0.134675;0.203237;0.279486;0.353967;0.438052;0.559215;0.639552;0.725001;0.806978;0.885953;0.970656;1.000000;1.000000" keyTimes="0.000000;0.033333;0.066667;0.100000;0.133333;0.166667;0.200000;0.233333;0.266667;0.300000;0.333333;0.366667;0.400000;0.433333;1.000000" calcMode="linear" dur="12s" repeatCount="indefinite"/>
+        <circle r="6.2" fill="#7dd3fc" opacity=".26"/>
+        <circle r="3.3" fill="#7dd3fc"/>
+        <circle r="1.6" fill="#ffffff"/>
+      </g>
+    </g>
+    <g opacity="1"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.000000;0.433333;0.458333;1.000000" dur="12s" repeatCount="indefinite"/><circle cx="344" cy="62" r="5.7" fill="#7dd3fc" opacity=".22"/><circle cx="344" cy="62" r="2.9" fill="#7dd3fc"/></g>
+  </g>
+  <g class="still" aria-hidden="true">
+    <path d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000 V102 H16 Z" fill="url(#act-area)"/>
+    <path class="line" d="M16 102 H37.626 V102.000 H65.560 V102.000 H90.791 V102.000 H118.725 V101.875 H145.758 V101.498 H173.692 V98.489 H200.725 V80.934 H228.659 V79.304 H256.593 V75.793 H283.626 V72.658 H311.560 V71.530 H338.593 V67.392 H344.000 V62.000" stroke="url(#mint)" stroke-width="1.75"/>
+    <circle cx="344" cy="62" r="5.7" fill="#7dd3fc" opacity=".22"/><circle cx="344" cy="62" r="2.9" fill="#7dd3fc"/>
+  </g>
   <g class="mono" fill="#64748b" font-size="10">
     <text x="16" y="119">Dec 2025</text>
     <text x="174.59" y="119" text-anchor="middle">Jun 2026</text>
