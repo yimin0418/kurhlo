@@ -148,7 +148,7 @@ def header_banner(*, mobile: bool, dark: bool) -> str:
   </g>'''
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="hdr-title hdr-desc">
-  <title id="hdr-title">Yimin Wang (@kurhlo)</title>
+  <title id="hdr-title">Yimin Wang (@yimin0418)</title>
   <desc id="hdr-desc">I am an undergraduate in Computer Science at Shanghai University of Electric Power. My research interests center on Video Understanding and Recursive Self-Improvement (RSI)—exploring how multimodal models perceive temporal structure and iteratively refine their own reasoning and capabilities.</desc>
   <style>
     .sans {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }}
@@ -338,7 +338,7 @@ def activity_staircase(username: str, days: list[dict], *, mobile: bool, dark: b
 
 def main() -> None:
     argument_parser = argparse.ArgumentParser(description=__doc__)
-    argument_parser.add_argument("--username", default="kurhlo")
+    argument_parser.add_argument("--username", default="yimin0418")
     argument_parser.add_argument("--calendar-html", type=Path,
                                  help="Read a saved public calendar response instead of fetching it")
     argument_parser.add_argument("--output-dir", type=Path,
