@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="102" viewBox="0 0 720 102" role="img" aria-labelledby="title description">
   <title id="title">Cumulative public contributions over the past year</title>
-  <desc id="description">yimin0418: 320 public contributions from 2025-12-07 to 2026-12-06. The staircase rises at the end of each observed month. Monthly counts, including partial months: 2025-12: 0; 2026-01: 0; 2026-02: 0; 2026-03: 1; 2026-04: 3; 2026-05: 24; 2026-06: 140; 2026-07: 13; 2026-08: 28; 2026-09: 25; 2026-10: 9; 2026-11: 33; 2026-12: 44.</desc>
-  <metadata>{&quot;username&quot;:&quot;yimin0418&quot;,&quot;source&quot;:&quot;https://github.com/users/yimin0418/contributions&quot;,&quot;first_date&quot;:&quot;2025-12-07&quot;,&quot;last_date&quot;:&quot;2026-12-06&quot;,&quot;total&quot;:320,&quot;days&quot;:365}</metadata>
+  <desc id="description">yimin0418: 321 public contributions from 2025-12-07 to 2026-12-06. The staircase rises at the end of each observed month. Monthly counts, including partial months: 2025-12: 0; 2026-01: 0; 2026-02: 0; 2026-03: 1; 2026-04: 3; 2026-05: 24; 2026-06: 140; 2026-07: 13; 2026-08: 28; 2026-09: 25; 2026-10: 9; 2026-11: 33; 2026-12: 45.</desc>
+  <metadata>{&quot;username&quot;:&quot;yimin0418&quot;,&quot;source&quot;:&quot;https://github.com/users/yimin0418/contributions&quot;,&quot;first_date&quot;:&quot;2025-12-07&quot;,&quot;last_date&quot;:&quot;2026-12-06&quot;,&quot;total&quot;:321,&quot;days&quot;:365}</metadata>
   <style>
     .serif { font-family: "Iowan Old Style", Georgia, "Palatino Linotype", "Times New Roman", serif; font-variant-numeric: tabular-nums; }
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
@@ -19,11 +19,11 @@
   </defs>
   <line x1="36" x2="684" y1="8" y2="8" stroke="#e4e7ec"/>
   <text x="36" y="38" class="mono" fill="#64748b" font-size="10" font-weight="600" letter-spacing="1.2">PUBLIC CONTRIBUTIONS</text>
-  <text x="36" y="70" class="serif" fill="#18181b" font-size="27" font-weight="700">320<tspan dx="8" class="mono" font-size="10.5" font-weight="400" fill="#64748b">past year</tspan></text>
+  <text x="36" y="70" class="serif" fill="#18181b" font-size="27" font-weight="700">321<tspan dx="8" class="mono" font-size="10.5" font-weight="400" fill="#64748b">past year</tspan></text>
   <line x1="244" x2="684" y1="49.0" y2="49.0" stroke="#e4e7ec" stroke-dasharray="2 4" opacity=".7"/>
   <line x1="244" x2="684" y1="74" y2="74" stroke="#e4e7ec"/>
-  <path d="M244 74 H273.011 V74.000 H310.484 V74.000 H344.330 V74.000 H381.802 V73.844 H418.066 V73.375 H455.538 V69.625 H491.802 V47.750 H529.275 V45.719 H566.747 V41.344 H603.011 V37.438 H640.484 V36.031 H676.747 V30.875 H684.000 V24.000 V74 H244 Z" fill="url(#act-area)"/>
-  <path class="line" d="M244 74 H273.011 V74.000 H310.484 V74.000 H344.330 V74.000 H381.802 V73.844 H418.066 V73.375 H455.538 V69.625 H491.802 V47.750 H529.275 V45.719 H566.747 V41.344 H603.011 V37.438 H640.484 V36.031 H676.747 V30.875 H684.000 V24.000" stroke="url(#mint)" stroke-width="1.75"/>
+  <path d="M244 74 H273.011 V74.000 H310.484 V74.000 H344.330 V74.000 H381.802 V73.844 H418.066 V73.377 H455.538 V69.639 H491.802 V47.832 H529.275 V45.807 H566.747 V41.445 H603.011 V37.551 H640.484 V36.150 H676.747 V31.009 H684.000 V24.000 V74 H244 Z" fill="url(#act-area)"/>
+  <path class="line" d="M244 74 H273.011 V74.000 H310.484 V74.000 H344.330 V74.000 H381.802 V73.844 H418.066 V73.377 H455.538 V69.639 H491.802 V47.832 H529.275 V45.807 H566.747 V41.445 H603.011 V37.551 H640.484 V36.150 H676.747 V31.009 H684.000 V24.000" stroke="url(#mint)" stroke-width="1.75"/>
   <circle cx="684" cy="24" r="5.7" fill="#0284c7" opacity=".22"/><circle cx="684" cy="24" r="2.9" fill="#0284c7"/>
   <g class="mono" fill="#64748b" font-size="10">
     <text x="244" y="92">Dec 2025</text>
