@@ -214,61 +214,18 @@ def activity_staircase(username: str, days: list[dict], *, mobile: bool, dark: b
     )
 
     cumulative = 0
-    distances = [0.0]
-    readings = [(0, f"{first:%b %Y}")]
     path_commands = [f"M{left} {bottom}"]
     for end, count in months:
         cumulative += count
         x = left + (right - left) * (end - first).days / (last - first).days
         y = bottom - (bottom - top) * cumulative / max(total, 1)
         path_commands.append(f"H{x:.3f} V{y:.3f}")
-        distances.append(x - left + bottom - y)
-        readings.append((cumulative, f"{end:%b %Y}"))
     path = " ".join(path_commands)
     area_path = f"{path} V{bottom} H{left} Z"
-    length = max(distances[-1], 1.0)
-    fractions = [distance / length for distance in distances] + [1.0]
 
-    cycle_seconds = 12
-    draw_end = 5.2 / cycle_seconds
-    fade_end = draw_end + 0.3 / cycle_seconds
-    times = [draw_end * index / len(months) for index in range(len(months) + 1)] + [1.0]
-
-    def decimals(values):
-        return ";".join(f"{value:.6f}" for value in values)
-
-    def animation(attribute, values, keys=times, *, discrete=False):
-        values = ";".join(f"{value:.6f}" if isinstance(value, float) else str(value) for value in values)
-        mode = ' calcMode="discrete"' if discrete else ""
-        return (f'<animate attributeName="{attribute}" values="{values}" keyTimes="{decimals(keys)}"'
-                f'{mode} dur="{cycle_seconds}s" repeatCount="indefinite"/>')
-
-    def reading(count, period):
-        return (f'<text x="{label_x}" y="{count_y}" class="serif" fill="{ink}" font-size="{count_size}" '
-                f'font-weight="700">{count:,}<tspan dx="8" class="mono" font-size="10.5" '
-                f'font-weight="400" fill="{muted}">{period}</tspan></text>')
-
-    tails = []
-    band = (22 if mobile else 29) / length / 4
-    for index, (weight, opacity) in enumerate(((1.7, 0.20), (2.1, 0.36), (2.6, 0.56), (3.2, 0.80))):
-        travel = animation("stroke-dashoffset", [band * (4 - index) - fraction for fraction in fractions])
-        tails.append(f'<path class="line" d="{path}" pathLength="1" stroke="{comet}" stroke-width="{weight}" '
-                     f'stroke-opacity="{opacity}" stroke-dasharray="{band:.6f} 1">{travel}</path>')
-    tail = "\n      ".join(tails)
-    appear = animation("opacity", [0, 1, 1, 0, 0], [0, 0.014, draw_end, fade_end, 1])
-    at_end = animation("opacity", [0, 0, 1, 1], [0, draw_end, fade_end, 1])
-    reveal = animation("stroke-dashoffset", [1 - fraction for fraction in fractions])
-    full_reading = reading(total, "past year")
-    monthly_readings = []
-    for index, (count, period) in enumerate(readings[:-1]):
-        start, end = times[index:index + 2]
-        states, keys = (("hidden", "visible", "hidden", "hidden"), (0, start, end, 1)) if index else (
-            ("visible", "hidden", "hidden"), (0, end, 1)
-        )
-        show = animation("visibility", states, keys, discrete=True)
-        monthly_readings.append(f'<g visibility="hidden">{show}{reading(count, period)}</g>')
-    show_total = animation("visibility", ["hidden", "visible", "visible"], [0, draw_end, 1], discrete=True)
-    counter = "\n    ".join(monthly_readings)
+    full_reading = (f'<text x="{label_x}" y="{count_y}" class="serif" fill="{ink}" font-size="{count_size}" '
+                    f'font-weight="700">{total:,}<tspan dx="8" class="mono" font-size="10.5" '
+                    f'font-weight="400" fill="{muted}">past year</tspan></text>')
     end_y = top if total else bottom
     marker = (f'<circle cx="{right}" cy="{end_y}" r="5.7" fill="{comet}" opacity=".22"/>'
               f'<circle cx="{right}" cy="{end_y}" r="2.9" fill="{comet}"/>')
@@ -283,11 +240,6 @@ def activity_staircase(username: str, days: list[dict], *, mobile: bool, dark: b
     .serif {{ font-family: "Iowan Old Style", Georgia, "Palatino Linotype", "Times New Roman", serif; font-variant-numeric: tabular-nums; }}
     .mono {{ font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }}
     .line {{ fill: none; stroke-linecap: round; stroke-linejoin: round; }}
-    .still {{ display: none; }}
-    @media (prefers-reduced-motion: reduce) {{
-      .animated {{ display: none; }}
-      .still {{ display: inline; }}
-    }}
   </style>
   <defs>
     <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
@@ -303,30 +255,10 @@ def activity_staircase(username: str, days: list[dict], *, mobile: bool, dark: b
   <text x="{label_x}" y="{title_y}" class="mono" fill="{muted}" font-size="10" font-weight="600" letter-spacing="1.2">PUBLIC CONTRIBUTIONS</text>
   <line x1="{left}" x2="{right}" y1="{(top + bottom) / 2}" y2="{(top + bottom) / 2}" stroke="{rule}" stroke-dasharray="2 4" opacity=".7"/>
   <line x1="{left}" x2="{right}" y1="{bottom}" y2="{bottom}" stroke="{rule}"/>
-  <path class="line" d="{path}" stroke="{end_c}" stroke-width="1.2" opacity=".2"/>
-  <g class="animated" aria-hidden="true">
-    <g opacity="1">{at_end}<path d="{area_path}" fill="url(#act-area)"/></g>
-    <path class="line" d="{path}" pathLength="1" stroke="url(#mint)" stroke-width="1.75" stroke-dasharray="1">{reveal}</path>
-    <g opacity="0">
-      {appear}
-      {tail}
-      <g>
-        <animateMotion path="{path}" keyPoints="{decimals(fractions)}" keyTimes="{decimals(times)}" calcMode="linear" dur="{cycle_seconds}s" repeatCount="indefinite"/>
-        <circle r="6.2" fill="{comet}" opacity=".26"/>
-        <circle r="3.3" fill="{comet}"/>
-        <circle r="1.6" fill="#ffffff"/>
-      </g>
-    </g>
-    <g opacity="1">{at_end}{marker}</g>
-    {counter}
-    <g visibility="visible">{show_total}{full_reading}</g>
-  </g>
-  <g class="still" aria-hidden="true">
-    <path d="{area_path}" fill="url(#act-area)"/>
-    <path class="line" d="{path}" stroke="url(#mint)" stroke-width="1.75"/>
-    {marker}
-    {full_reading}
-  </g>
+  <path d="{area_path}" fill="url(#act-area)"/>
+  <path class="line" d="{path}" stroke="url(#mint)" stroke-width="1.75"/>
+  {marker}
+  {full_reading}
   <g class="mono" fill="{muted}" font-size="10">
     <text x="{left}" y="{axis}">{first:%b %Y}</text>
     <text x="{mid_x:.2f}" y="{axis}" text-anchor="middle">{midpoint:%b %Y}</text>
