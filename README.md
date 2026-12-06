@@ -17,9 +17,9 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-mobile-dark.svg?v=11">
-    <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg?v=11">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=11">
-    <img src="assets/activity.svg?v=11" alt="Cumulative public contributions over the past year." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/staircase-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/staircase-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/staircase-dark.svg">
+    <img src="assets/staircase.svg" alt="Cumulative public contributions over the past year." width="100%">
   </picture>
 </p>

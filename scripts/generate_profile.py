@@ -286,10 +286,10 @@ def main() -> None:
         "header-dark.svg": header_banner(mobile=False, dark=True),
         "header-mobile.svg": header_banner(mobile=True, dark=False),
         "header-mobile-dark.svg": header_banner(mobile=True, dark=True),
-        "activity.svg": activity_staircase(arguments.username, days, mobile=False, dark=False),
-        "activity-dark.svg": activity_staircase(arguments.username, days, mobile=False, dark=True),
-        "activity-mobile.svg": activity_staircase(arguments.username, days, mobile=True, dark=False),
-        "activity-mobile-dark.svg": activity_staircase(arguments.username, days, mobile=True, dark=True),
+        "staircase.svg": activity_staircase(arguments.username, days, mobile=False, dark=False),
+        "staircase-dark.svg": activity_staircase(arguments.username, days, mobile=False, dark=True),
+        "staircase-mobile.svg": activity_staircase(arguments.username, days, mobile=True, dark=False),
+        "staircase-mobile-dark.svg": activity_staircase(arguments.username, days, mobile=True, dark=True),
     }
     for svg in images.values():
         ET.fromstring(svg)
