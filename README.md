@@ -1,25 +1,22 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg?v=4">
-    <source media="(max-width: 600px)" srcset="assets/header-mobile.svg?v=4">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4">
-    <img src="assets/header.svg?v=4" alt="Yimin Wang — Undergraduate in Computer Science at Shanghai University of Electric Power. Research interests in Video Understanding and Recursive Self-Improvement (RSI)." width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apple-header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/apple-header-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apple-header-dark.svg">
+  <img src="assets/apple-header.svg" alt="Yimin Wang — Computer Science undergraduate at Shanghai University of Electric Power. Research interests lie in Video Understanding and Recursive Self-Improvement." width="100%">
+</picture>
 
-<p align="center">
-  <samp>
-    <a href="mailto:wyimin0418@gmail.com">wyimin0418@gmail.com</a> .
-    <a href="https://github.com/yimin0418">@yimin0418</a> .
-    shanghai, utc+8
-  </samp>
-</p>
-
-<p align="center">
+<a href="mailto:wyimin0418@gmail.com">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/staircase-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/staircase-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/staircase-dark.svg">
-    <img src="assets/staircase.svg" alt="Cumulative public contributions over the past year." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apple-contact-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/apple-contact-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/apple-contact-dark.svg">
+    <img src="assets/apple-contact.svg" alt="Email wyimin0418@gmail.com · GitHub @yimin0418" width="100%">
   </picture>
-</p>
+</a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apple-chart-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/apple-chart-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apple-chart-dark.svg">
+  <img src="assets/apple-chart.svg" alt="Public contributions step chart over the past 12 months." width="100%">
+</picture>

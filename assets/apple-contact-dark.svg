@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="26" viewBox="0 0 720 26" role="img" aria-labelledby="cnt-title">
+  <title id="cnt-title">Email Yimin Wang at wyimin0418@gmail.com · GitHub @yimin0418</title>
+  <style>
+    .serif { font-family: "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Baskerville, Georgia, "Times New Roman", serif; }
+  </style>
+  <text x="1" y="18" class="serif" font-size="13.5" fill="#8e8e93">
+    <tspan fill="#4fd1b5">wyimin0418@gmail.com</tspan>
+    <tspan dx="6">·</tspan>
+    <tspan dx="6" fill="#d1d5db">@yimin0418</tspan>
+  </text>
+</svg>
